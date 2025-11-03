@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "agentkit Amazing",
-  description: "agentkit Amazing - Powered by ChatKit",
+  title: "The Point of a Mile",
+  description: "The Point of a Mile - Powered by ChatKit",
 };
 
 export default function RootLayout({

@@ -54,11 +54,47 @@ Visit `http://localhost:3000` and start chatting. Use the prompts on the start s
 
 ### 5. Deploy your app
 
-```bash
-npm run build
-```
+#### Deploy to Vercel
 
-Before deploying your app, you need to verify the domain by adding it to the [Domain allowlist](https://platform.openai.com/settings/organization/security/domain-allowlist) on your dashboard.
+**Option 1: Using Vercel CLI**
+
+1. Install Vercel CLI (if not already installed):
+   ```bash
+   npm i -g vercel
+   ```
+
+2. Deploy:
+   ```bash
+   vercel
+   ```
+
+3. For production deployment:
+   ```bash
+   vercel --prod
+   ```
+
+**Option 2: Using Vercel Dashboard**
+
+1. Push your code to GitHub/GitLab/Bitbucket
+2. Go to [vercel.com](https://vercel.com) and import your repository
+3. Vercel will auto-detect Next.js and configure the build settings
+
+**Configure Environment Variables**
+
+After deploying, add these environment variables in your Vercel project settings:
+
+- `OPENAI_API_KEY` — Your OpenAI API key (marked as Secret)
+- `NEXT_PUBLIC_CHATKIT_WORKFLOW_ID` — Your ChatKit workflow ID
+- `CHATKIT_DOMAIN_KEY` — Domain key from OpenAI Domain allowlist (required if domain is allowlisted)
+- `CHATKIT_API_BASE` — (Optional) Custom ChatKit API base URL
+
+To set environment variables:
+1. Go to your project on Vercel Dashboard
+2. Navigate to Settings → Environment Variables
+3. Add each variable for Production, Preview, and Development environments
+4. Redeploy after adding environment variables
+
+**Important:** Before deploying, add your Vercel domain to the [Domain allowlist](https://platform.openai.com/settings/organization/security/domain-allowlist) on your OpenAI dashboard.
 
 ## Customization Tips
 

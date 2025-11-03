@@ -13,9 +13,9 @@ export const STARTER_PROMPTS: StartScreenPrompt[] = [
   },
 ];
 
-export const PLACEHOLDER_INPUT = "Ask anything...";
+export const PLACEHOLDER_INPUT = "Ask about redeeming miles or recommending a credit card...";
 
-export const GREETING = "How can I help you today?";
+export const GREETING = "How can I help you with award travel today?";
 
 export const getThemeConfig = (theme: ColorScheme): ThemeOption => ({
   color: {
